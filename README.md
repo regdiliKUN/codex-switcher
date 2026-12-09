@@ -144,4 +144,4 @@ venv\Scripts\python tools\make_icon.py assets
 
 ## 许可
 
-MIT，见 [LICENSE](LICENSE)。
+AGPL-3.0，见 [LICENSE](LICENSE)。
